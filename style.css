@@ -55,8 +55,10 @@ header {
     margin: 20px 0;
 }
 
-.hero img {
-    max-width: 100%;
+.escalar {
+    width: 25%;
+    max-width: 200px;
+    min-width: 100px;
     height: auto;
 }
 
